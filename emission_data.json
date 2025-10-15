@@ -1,0 +1,18 @@
+{
+    "farm_manure_emissions": [
+        {
+            "Farm A": 2578.7720997376205
+        },
+        {
+            "Farm B": 6189.053039370288
+        }
+    ],
+    "farm_fermentation_emissions": [
+        {
+            "Farm A": 27907.7149304
+        },
+        {
+            "Farm B": 66978.51583296001
+        }
+    ]
+}

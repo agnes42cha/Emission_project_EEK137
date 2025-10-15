@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Farm A",
+        "animals": [
+            {
+                "name": "Cow",
+                "count": 250,
+                "MILK": 5.5,
+                "FAT": 4.25,
+                "FCM": 13.349952000000002,
+                "BW": 650,
+                "UE": 0.04,
+                "ASH": 0.08,
+                "DE": 70,
+                "GE": 296.179930624,
+                "GE_FEED": 18.4,
+                "MY": 19,
+                "DMI": 16.09673536,
+                "manure_systems": [
+                    {
+                        "name": "Liquid",
+                        "MCF": 3.5,
+                        "B0": 0.24,
+                        "fraction": 0
+                    },
+                    {
+                        "name": "Dry",
+                        "MCF": 2,
+                        "B0": 0.24,
+                        "fraction": 0
+                    },
+                    {
+                        "name": "Digester",
+                        "MCF": 12.14,
+                        "B0": 0.24,
+                        "fraction": 1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Farm B",
+        "animals": [
+            {
+                "name": "Cow",
+                "count": 600,
+                "MILK": 5.5,
+                "FAT": 4.25,
+                "FCM": 13.349952000000002,
+                "BW": 650,
+                "UE": 0.04,
+                "ASH": 0.08,
+                "DE": 70,
+                "GE": 296.179930624,
+                "GE_FEED": 18.4,
+                "MY": 19,
+                "DMI": 16.09673536,
+                "manure_systems": [
+                    {
+                        "name": "Liquid",
+                        "MCF": 3.5,
+                        "B0": 0.24,
+                        "fraction": 1
+                    },
+                    {
+                        "name": "Dry",
+                        "MCF": 2,
+                        "B0": 0.24,
+                        "fraction": 0
+                    },
+                    {
+                        "name": "Digester",
+                        "MCF": 1,
+                        "B0": 0.24,
+                        "fraction": 0
+                    }
+                ]
+            }
+        ]
+    }
+]
